@@ -363,8 +363,8 @@ This is **completely separate** from maya-dates implementation.
 
 ## Related Documents
 
-- [Parser Architecture Analysis](./parser-architecture.md)
-- [maya-dates 1.3.0 Impact Assessment](./maya-dates-impact.md)
-- [Issue #1: Migrate Deep Imports](../../issues/maya-calculator-parser/01-migrate-deep-imports.md)
-- [Issue #8: Calculator Consolidation](../../issues/maya-calculator/08-calculator-consolidation.md)
-- [Issue #12: Dependency Range Update](../../issues/maya-calculator-parser/12-dependency-range.md)
+- [Parser Architecture Analysis](https://github.com/drewsonne/maya-calculator-parser/wiki/Parser-Architecture-Analysis)
+- [maya-dates 1.3.0 Impact Assessment](https://github.com/drewsonne/maya-calculator-parser/wiki/maya%E2%80%90dates-1.3.0-Impact-Assessment)
+- [Issue #18: Migrate Deep Imports](https://github.com/drewsonne/maya-calculator-parser/issues/17)
+- [Issue #8: Calculator Consolidation](https://github.com/drewsonne/maya-calculator/issues/27)
+- [Issue #27: Dependency Range Update](https://github.com/drewsonne/maya-calculator-parser/issues/27)
