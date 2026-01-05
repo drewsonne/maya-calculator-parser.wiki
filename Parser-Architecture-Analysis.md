@@ -577,6 +577,6 @@ describe('Parser Equivalence', () => {
 
 - [Dependency Graph Analysis](https://github.com/drewsonne/maya-calculator-parser/wiki/Dependency-Graph-Analysis)
 - [maya-dates 1.3.0 Impact Assessment](https://github.com/drewsonne/maya-calculator-parser/wiki/maya%E2%80%90dates-1.3.0-Impact-Assessment)
-- https://github.com/drewsonne/maya-calculator-parser/issues/18
-- [Issue #3: Chevrotain Parser](../../issues/maya-calculator-parser/03-chevrotain-parser.md)
-- [Issue #5: Error Diagnostics](../../issues/maya-calculator-parser/05-error-diagnostics.md)
+- [Issue #18 Formal Grammar](https://github.com/drewsonne/maya-calculator-parser/issues/18)
+- [Issue #3: Chevrotain Parser](https://github.com/drewsonne/maya-calculator-parser/issues/19)
+- [Issue #5: Error Diagnostics](https://github.com/drewsonne/maya-calculator-parser/issues/21)
